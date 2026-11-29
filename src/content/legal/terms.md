@@ -40,6 +40,19 @@ When a repair or replacement is part of an insurance claim, we can work directly
 
 All Pro Plumbing Heating and Air operates as a licensed contractor under California state regulations. Our liability is limited to the work described in the signed work-authorization form. We are not responsible for pre-existing conditions, concealed damage unrelated to the authorized scope, or issues that arise from deferred maintenance outside the work we performed. Nothing in these terms limits any rights you may have under California consumer protection law.
 
+## SMS / Text Messaging Terms
+
+All Pro Plumbing Heating and Air runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** All Pro Plumbing Heating and Air customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (661) 863-9242 or email info@allproplumbingheatingandair.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a concern arises about completed work, contact us first, most issues can be resolved quickly with a follow-up visit or a direct conversation. If a dispute cannot be resolved informally, the parties agree to pursue resolution through mediation or, if necessary, through the courts of Kern County, California, under California law.

@@ -38,6 +38,14 @@ We do not use your contact information for unsolicited marketing, and we do not 
 
 We share your information only when you've asked us to or when it's necessary to complete the service you requested. If you're coordinating a repair through a homeowner's insurance claim, we may communicate directly with your carrier or adjuster, but only with your authorization. We do not share your data with advertisers, data brokers, or unrelated businesses.
 
+## Text Messaging and Mobile Information
+
+All Pro Plumbing Heating and Air sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from All Pro Plumbing Heating and Air. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (661) 863-9242. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. All Pro Plumbing Heating and Air collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
+
 ## Data Retention
 
 Contact form submissions and job records are retained for as long as reasonably necessary for business, legal, and insurance purposes, typically up to seven years, consistent with California contractor record-keeping norms. You may request deletion of your personal information at any time (see below).
