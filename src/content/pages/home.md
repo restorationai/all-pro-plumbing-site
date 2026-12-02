@@ -23,7 +23,7 @@ When a pipe bursts at midnight or your AC quits on a 105° Bakersfield afternoon
 
 **Water heaters**, Whether your tank is rumbling with sediment and running cold or you're ready to move to a tankless system, we size, install, and test the right unit for your household's demand and Bakersfield's hard water conditions.
 
-**Heating**, A furnace that won't ignite or a heat pump struggling on a cold January night is a comfort and safety issue. We service and replace gas furnaces, heat pumps, and related components so your system is ready before the temperature drops.
+**Heating**, A furnace that won't ignite or a heat pump struggling on a cold January night is a comfort and safety issue. We handle [furnace repair in Bakersfield](/services/furnace-repair/), and we service and replace gas furnaces, heat pumps, and related components so your system is ready before the temperature drops.
 
 **Air conditioning**, Bakersfield summers push condensers hard. Whether your system is short-cycling, blowing warm air, or simply overdue for a tune-up before peak season, we service all major brands and handle full system replacements when repairs no longer make sense.
 

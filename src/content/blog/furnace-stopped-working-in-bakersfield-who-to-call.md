@@ -65,4 +65,4 @@ One call covers the diagnosis, the repair quote in writing, and if the furnace t
 
 **About All Pro Plumbing Heating and Air**
 
-All Pro Plumbing Heating and Air is a licensed contractor (license #960566) providing 24/7 plumbing, heating, and air service across Bakersfield, CA and surrounding Kern County communities including Oildale, Rosedale, Shafter, Delano, and Taft. Their technicians handle furnace repair and installation, gas line service, water heaters, drains, and air conditioning for homes across the valley, from pre-1970 slab homes downtown to newer tract construction in Rosedale and Gossamer Grove.
+All Pro Plumbing Heating and Air is a licensed contractor (license #960566) providing 24/7 plumbing, heating, and air service across Bakersfield, CA and surrounding Kern County communities including Oildale, Rosedale, Shafter, Delano, and Taft. Their technicians handle [furnace repair in Bakersfield](/services/furnace-repair/), furnace installation, gas line service, water heaters, drains, and air conditioning for homes across the valley, from pre-1970 slab homes downtown to newer tract construction in Rosedale and Gossamer Grove.
