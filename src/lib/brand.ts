@@ -48,7 +48,7 @@ export const brand = {
   licensedInsuredAttested: false as boolean,
   certifications: [] as string[],
   trustBadges: [] as string[],
-  jobPhotos: [] as string[],
+  jobPhotos: ["https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1783380243102/job-photos/posted/1791565681498-7d4cabdb.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1783380243102/job-photos/posted/1791565680287-e35f6c1b.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1783380243102/job-photos/posted/1791565678045-8746e68d.jpg", "https://nyscciinkhlutvqkgyvq.supabase.co/storage/v1/object/public/branding/CO-1783380243102/job-photos/posted/r1793828370_1791565676590-b4e4b5f8.jpg"] as string[],
   sameAsUrls: [] as string[], // 2026-09-13: purged 8 wrong-entity URLs (Oceanside/Ontario/St George same-name companies); nap_audit rows marked wrong_entity; nightly sync rebuilds from verified-ours only
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
