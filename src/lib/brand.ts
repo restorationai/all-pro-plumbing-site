@@ -5,6 +5,11 @@
 export const brand = {
   slug: "all-pro-plumbing",
   displayName: "All Pro Plumbing Heating and Air",
+  // THE BUSINESS NAME every name block prints (Santino 2026-12-06,
+  // scripts/site_name_match.py): Google's public name for the main profile,
+  // or the full new name once the rename switched the site. Read through
+  // src/lib/siteName.ts googleNameOr(). Empty = each block's older field.
+  googleName: "All Pro Plumbing Heating & Air",
   shortName: "All Pro",
   legalName: "All Pro Plumbing Heating and Air",
   domain: "allproplumbingheatingandair.com",

@@ -18,6 +18,7 @@ import RecentWork from "~/components/RecentWork.astro";
 import ProudlyServing from "~/components/ui/ProudlyServing.astro";
 import ReviewsSection from "~/components/ui/ReviewsSection.astro";
 import { brand } from "~/lib/brand";
+import { googleNameOr } from "~/lib/siteName";
 import homepageServices from "~/data/homepage-services.json";
 import { workPairs } from "~/data/work";
 
@@ -73,7 +74,7 @@ const faqItems = homeFaq();
   {/* Awards (Santino 11-01): its own section, strongest first, each linked. */}
   <HomeAwards />
 
-  <AboutSection imageSrc="/images/team.webp" imageAlt={`${brand.displayName} technician loading a branded service van in Bakersfield, CA`}>
+  <AboutSection imageSrc="/images/team.webp" imageAlt={`${googleNameOr(brand.displayName)} technician loading a branded service van in Bakersfield, CA`}>
     <p>
       {brand.displayName} serves {brand.primaryCity} and the surrounding {brand.primaryState} area with full-service plumbing, heating, and air conditioning. From emergency plumbing repairs, drain cleaning, and water heater service to complete AC and furnace installation, our technicians handle it all — and we answer the phone 24/7, so help is on the way the moment something goes wrong.
     </p>
