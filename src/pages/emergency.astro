@@ -71,15 +71,15 @@ const faq = [
   },
   {
     question: "What counts as a plumbing or HVAC emergency?",
-    answer: `Anything that is actively damaging your home or making it unsafe or unlivable: a burst or leaking pipe you cannot stop, a sewer backup, a failed water heater flooding the garage, no heat during a cold snap, or no air conditioning in extreme summer heat. If you are not sure, call ${brand.phone} — we will tell you honestly whether it can wait.`,
+    answer: `Anything that is actively damaging your home or making it unsafe or unlivable: a burst or leaking pipe you cannot stop, a sewer backup, a failed water heater flooding the garage, no heat during a cold snap, or no air conditioning in extreme summer heat. If you are not sure, call ${brand.phone}: we will tell you honestly whether it can wait.`,
   },
   {
     question: "Will I know the price before you start?",
-    answer: `Yes. We diagnose the problem first and give you upfront pricing before any work begins — no surprise charges after the fact.`,
+    answer: `Yes. We diagnose the problem first and give you upfront pricing before any work begins: no surprise charges after the fact.`,
   },
   {
     question: "Should I shut off my water while I wait?",
-    answer: `If a pipe has burst or a fixture will not stop leaking, yes — close the main shut-off valve, usually where the water line enters the house. If you smell gas, do not operate switches or appliances: leave the house first, then call your gas utility's emergency line, then call us at ${brand.phone}.`,
+    answer: `If a pipe has burst or a fixture will not stop leaking, yes: close the main shut-off valve, usually where the water line enters the house. If you smell gas, do not operate switches or appliances: leave the house first, then call your gas utility's emergency line, then call us at ${brand.phone}.`,
   },
 ];
 ---
@@ -127,11 +127,11 @@ const faq = [
           <a href={`tel:${brand.phoneRaw}`} class="font-bold whitespace-nowrap">{brand.phone}</a>.
         </p>
         <ol class="space-y-4 mt-8">
-          <li><strong>Burst pipe or major leak?</strong> Close the main shut-off valve — usually where the water line enters the house, or at the fixture that failed.</li>
-          <li><strong>Smell gas?</strong> Do not flip switches or light anything. Get everyone out of the house, then call your gas utility's emergency line — then call us.</li>
-          <li><strong>Sewage backing up?</strong> Stop running water anywhere in the house and keep people and pets away from affected areas — sewage carries bacteria.</li>
+          <li><strong>Burst pipe or major leak?</strong> Close the main shut-off valve, usually where the water line enters the house, or at the fixture that failed.</li>
+          <li><strong>Smell gas?</strong> Do not flip switches or light anything. Get everyone out of the house, then call your gas utility's emergency line: then call us.</li>
+          <li><strong>Sewage backing up?</strong> Stop running water anywhere in the house and keep people and pets away from affected areas: sewage carries bacteria.</li>
           <li><strong>Water heater leaking?</strong> Turn off its cold-water supply valve, and switch off the breaker (electric) or gas valve (gas) if you can do so safely.</li>
-          <li><strong>No heat or AC in extreme weather?</strong> Check the breaker and thermostat batteries first — if that isn't it, leave the system off and call.</li>
+          <li><strong>No heat or AC in extreme weather?</strong> Check the breaker and thermostat batteries first, if that isn't it, leave the system off and call.</li>
           <li><strong>Call <a href={`tel:${brand.phoneRaw}`} class="whitespace-nowrap">{brand.phone}</a>.</strong> We will walk you through the rest and get a technician moving.</li>
         </ol>
       </div>
@@ -146,7 +146,7 @@ const faq = [
         <h2>How fast can {shortLabel} get here?</h2>
         <p class="text-lg text-dark-800">
           {is247
-            ? `${shortLabel} answers the phone 24/7 and technicians are typically on-site within 60 minutes of your call — day or night, weekends and holidays.`
+            ? `${shortLabel} answers the phone 24/7 and technicians are typically on-site within 60 minutes of your call: day or night, weekends and holidays.`
             : `${shortLabel} dispatches the nearest available technician as quickly as possible during business hours (${brand.hours}).`}
           Burst pipes and sewer backups get worse by the hour, so we treat every call as urgent.
         </p>
@@ -175,10 +175,10 @@ const faq = [
         <p class="text-lg text-dark-800">
           You will know the price before we start. {brand.displayName} diagnoses the problem first,
           explains what failed and what your options are, and gives you upfront pricing before any
-          work begins — so a stressful night doesn't come with a surprise bill.
+          work begins, so a stressful night doesn't come with a surprise bill.
         </p>
         <p>
-          For non-emergency work, we also offer free estimates — if the problem can safely wait
+          For non-emergency work, we also offer free estimates, if the problem can safely wait
           until morning, we will tell you so.
         </p>
       </div>
@@ -193,13 +193,13 @@ const faq = [
         <h2>What happens when the technician arrives?</h2>
         <p class="text-lg text-dark-800">
           The first job is to stop the damage from spreading, then get your plumbing, heat, or air
-          conditioning working again — the same visit whenever parts allow.
+          conditioning working again: the same visit whenever parts allow.
         </p>
         <ol class="space-y-4 mt-8">
-          <li><strong>Make it safe.</strong> We isolate the failure — shutting off water, gas, or power to the affected system — so the damage stops getting worse.</li>
+          <li><strong>Make it safe.</strong> We isolate the failure (shutting off water, gas, or power to the affected system) so the damage stops getting worse.</li>
           <li><strong>Diagnose the problem.</strong> We find the actual cause, not just the symptom: the failed fitting, the blocked line, the burned-out component.</li>
           <li><strong>Quote it upfront.</strong> You get the price and the options before any work begins, in plain language.</li>
-          <li><strong>Fix it.</strong> Our trucks are stocked for the common failures — burst pipes, water heaters, clogged drains, AC and furnace faults — so most repairs finish the same visit.</li>
+          <li><strong>Fix it.</strong> Our trucks are stocked for the common failures (burst pipes, water heaters, clogged drains, AC and furnace faults) so most repairs finish the same visit.</li>
           <li><strong>Verify and clean up.</strong> We test the repair under normal operation, walk you through what we did, and leave the work area clean.</li>
         </ol>
       </div>
@@ -222,6 +222,6 @@ const faq = [
 
   <CtaBanner
     heading={is247 ? "Plumbing emergency? We're awake." : "Plumbing emergency? Call us first."}
-    subheading={`One call gets a technician moving — ${brand.phone}.`}
+    subheading={`One call gets a technician moving: ${brand.phone}.`}
   />
 </BaseLayout>

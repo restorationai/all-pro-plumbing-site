@@ -23,7 +23,7 @@ import homepageServices from "~/data/homepage-services.json";
 import { workPairs } from "~/data/work";
 
 const entry = await getEntry("pages", "home");
-if (!entry) throw new Error("Missing content: pages/home.md — has Skill 3 rendered yet?");
+if (!entry) throw new Error("Missing content: pages/home.md, has Skill 3 rendered yet?");
 const { Content } = await entry.render();
 const data = entry.data;
 
@@ -76,7 +76,7 @@ const faqItems = homeFaq();
 
   <AboutSection imageSrc="/images/team.webp" imageAlt={`${googleNameOr(brand.displayName)} technician loading a branded service van in Bakersfield, CA`}>
     <p>
-      {brand.displayName} serves {brand.primaryCity} and the surrounding {brand.primaryState} area with full-service plumbing, heating, and air conditioning. From emergency plumbing repairs, drain cleaning, and water heater service to complete AC and furnace installation, our technicians handle it all — and we answer the phone 24/7, so help is on the way the moment something goes wrong.
+      {brand.displayName} serves {brand.primaryCity} and the surrounding {brand.primaryState} area with full-service plumbing, heating, and air conditioning. From emergency plumbing repairs, drain cleaning, and water heater service to complete AC and furnace installation, our technicians handle it all, and we answer the phone 24/7, so help is on the way the moment something goes wrong.
     </p>
   </AboutSection>
 
