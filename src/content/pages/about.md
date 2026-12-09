@@ -2,7 +2,7 @@
 archetype: "about"
 title: "About All Pro Plumbing Heating and Air | Bakersfield Plumbing & HVAC Company"
 h1: "About All Pro Plumbing Heating and Air"
-meta_description: "All Pro Plumbing Heating and Air has served Bakersfield since. Meet our plumbing and HVAC team. Locally owned."
+meta_description: "All Pro Plumbing Heating and Air serves Bakersfield. Meet our plumbing and HVAC team. Locally owned."
 primary_keyword: "all pro plumbing heating and air bakersfield"
 secondary_keywords: ["local plumbing company", "licensed plumbing contractor", "insured hvac contractor"]
 search_intent: "navigational_trust"
