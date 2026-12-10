@@ -43,6 +43,16 @@ export default {
           900: "#7f1d1d",
           950: "#450a0a",
         },
+        /* cta: the solid-fill pair (bg-cta + text-cta-fg) that HomeProof's call
+           button and the estimate form's submit button use. This config predates
+           it, so both rendered with no fill and dark-red text (rendered_check
+           12-09: 2.76:1 on the dark band). Fill = the site's own red primary-700,
+           white label 6.5:1; not a retint (the palette is hand-tuned, 09-11). */
+        cta: {
+          DEFAULT: "#b91c1c",
+          hover: "#991b1b",
+          fg: "#ffffff",
+        },
         accent: {
           // btn-accent renders WHITE text on this color — pick an accent that
           // keeps >= 4.5:1 contrast with white (WCAG AA). e.g. #dc2626 or #c2410c.
