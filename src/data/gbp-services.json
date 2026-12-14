@@ -3,15 +3,26 @@
     "Ductless AC Installation"
   ],
   "burst-pipe-repair": [
+    "Burst Pipe Plumber",
     "Burst Pipe Water Damage",
+    "Emergency Pipe Repair",
     "Frozen Pipe Water Damage",
+    "Pipe Leak Repair",
     "Pipe Leak Water Damage"
   ],
   "drain-cleaning": [
     "Hydro Jetting"
   ],
+  "ductless-mini-splits": [
+    "Ductless Mini Split Installation"
+  ],
   "ductwork": [
+    "Duct Replacement",
+    "Duct Sealing",
     "Ductwork Installation"
+  ],
+  "emergency-plumbing": [
+    "24 Hour Plumber"
   ],
   "leak-detection": [
     "Appliance Leak Cleanup"
@@ -20,6 +31,12 @@
     "Water Line Repair"
   ],
   "sewer-line-repair": [
-    "Main Sewer Line Repair"
+    "Main Sewer Line Repair",
+    "Sewer Backup Repair",
+    "Sewer Camera Inspection",
+    "Sewer Line Cleaning",
+    "Sewer Line Replacement",
+    "Trenchless Sewer Line Replacement",
+    "Trenchless Sewer Repair"
   ]
 }
