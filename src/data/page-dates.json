@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-11",
+  "modified": "2026-12-15",
   "published": "2026-07-08"
  },
  "/about/": {
@@ -186,6 +186,10 @@
  "/blog/trenchless-sewer-repair-explained/": {
   "modified": "2026-10-10",
   "published": "2026-07-02"
+ },
+ "/blog/water-heater-leaking-in-bakersfield-who-to-call/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/blog/water-heater-lifespan-repair-or-replace/": {
   "modified": "2026-10-03",
@@ -1828,7 +1832,7 @@
   "published": "2026-07-08"
  },
  "/services/burst-pipe-repair/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-07-08"
  },
  "/services/drain-cleaning/": {
@@ -1836,15 +1840,15 @@
   "published": "2026-07-08"
  },
  "/services/ductless-mini-splits/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-07-08"
  },
  "/services/ductwork/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-07-08"
  },
  "/services/emergency-plumbing/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-07-08"
  },
  "/services/furnace-installation/": {
@@ -1872,7 +1876,7 @@
   "published": "2026-07-08"
  },
  "/services/leak-detection/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-07-08"
  },
  "/services/plasma-guard-pro/": {
@@ -1884,7 +1888,7 @@
   "published": "2026-07-08"
  },
  "/services/sewer-line-repair/": {
-  "modified": "2026-12-10",
+  "modified": "2026-12-14",
   "published": "2026-07-08"
  },
  "/services/slab-leak-repair/": {
