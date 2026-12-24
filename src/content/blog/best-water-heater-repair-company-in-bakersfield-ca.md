@@ -46,7 +46,7 @@ Transparency Home Services is a plumbing company based in the 93311 zip code are
 
 | Company | Google Rating | Reviews | 24/7 Emergency | Licensed |
 |---|---|---|---|---|
-| All Pro Plumbing Heating and Air | 5.0 | 6 | Yes | Licensed (CA #960566) |
+| All Pro Plumbing Heating and Air | 5.0 | 8 | Yes | Licensed (CA #960566) |
 | Transparency Home Services | 4.9 | 65 | Not listed | Not listed |
 
 ## What should a Bakersfield water heater repair company actually get right?

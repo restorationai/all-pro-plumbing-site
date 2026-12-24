@@ -60,12 +60,14 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "5.0",
-  gbpReviewCount: "6",
+  gbpReviewCount: "8",
   gbpReviews: [
+    { author: "Haily", rating: 5, text: "I called them at the last minute, especially with the holidays approaching, and they were able to come out immediately. Brett did an excellent job! He took the time to answer all my questions and address some additional plumbing concerns I had. I’m so glad I called because they were able to resolve…", when: "December 2026" },
     { author: "Jimonte", rating: 5, text: "This company was very welcoming and nice. They were really informational when I talk to them.!", when: "November 2026" },
     { author: "Karen", rating: 5, text: "We needed restoration repair for our bathroom. I called and spoke with Jack, the owner, and he was prompt, professional, and provided a very reasonable estimate. The crew was on time, explained everything to us and did a great job. You can’t even tell our bathroom had any water damage. Thank you!", when: "October 2026" },
     { author: "Brittany", rating: 5, text: "All Pro Plumbing was amazing the tech was super nice and got my toilet working again!! They should have more companies out there like this one he gave great customer service!", when: "October 2026" },
     { author: "Neri", rating: 5, text: "Great service, and competitive plumbing prices.", when: "October 2026" },
+    { author: "Shana", rating: 5, text: "I called All Pro Plumbing for a slow shower draining drain. Great service fair prices and very knowledgeable plumbers. Highly recommended!", when: "October 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 plumbing, heating and air service in Bakersfield, CA.",
   ctaLabel: "24/7 Emergency Line",
